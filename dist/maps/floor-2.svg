@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <style>
+    .base { fill: #1e293b; stroke: #334155; stroke-width: 2px; }
+    .room { fill: #334155; stroke: #475569; stroke-width: 2px; }
+    .text { fill: #94a3b8; font-family: sans-serif; font-size: 24px; text-anchor: middle; }
+    .bg { fill: rgba(30, 41, 59, 0.5); rx: 20px; }
+  </style>
+
+  <rect width="1000" height="600" class="bg" />
+
+  <path d="M 100,100 L 900,100 L 900,500 L 100,500 Z" fill="none" stroke="#334155" stroke-width="2" />
+
+  <rect x="150" y="150" width="200" height="300" class="room" />
+  <text x="250" y="300" class="text">Server Room</text>
+
+  <rect x="450" y="150" width="300" height="150" class="room" />
+  <text x="600" y="225" class="text">Exec Meeting Room</text>
+
+  <rect x="550" y="350" width="300" height="150" class="room" />
+  <text x="700" y="425" class="text">Innovation Lab</text>
+</svg>
